@@ -7,6 +7,10 @@ I teach mostly methods—spatial, quantitative, and demographic. I am a firm bel
 
 ## Recent Teaching:
 
+### GIS Institute (Harvard University)
+
+This two-week workshop provides an intensive introduction to spatial analysis, mapping, and GIS. The Institute is structured around one week of lectures, hands-on tutorials, and guest lectures, followed by a week of independent project work that culminates in a full-day mini-conference. The Institute is aimed primarily at members of the Harvard community, especially PhD students and post-docs.
+
 ### Principles and Methods of Geographic Information Systems (Brown University)
 
 This course introduces students to the basics of spatial concepts and theories, how these matter in the real world (and in research), and how to operationalize and answer research questions using spatial data and methods. The primary purpose of the course is to enable students to become enlightened producers and consumers of geographic data, analysis, and products as performed using a GIS.

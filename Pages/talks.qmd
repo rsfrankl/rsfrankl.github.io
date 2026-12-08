@@ -3,9 +3,13 @@ title: "Talks"
 css: /Styles/website_styles.scss
 ---
 
-This is a curated selection...see [CV](/media/CV_Franklin_CURRENT.pdf) for the exhaustive, definitive list.
+This is a curated selection...see [CV](/media/CV_Franklin_CURRENT.pdf) for the definitive list.
 
 ### Invited Keynotes and Lectures
+
+“[We’re Nowhere Without People in Regional Science](https://www.rachelfranklin.org/Talks/Umea/),” Annual Lecture in Regional Science, CERUM, Umeå University, Sweden, December 3, 2026
+
+“[Depopulation is a Geographical Phenomenon](https://www.rachelfranklin.org/Talks/Finisterra/),” Finisterra Annual Lecture, Center of Geographical Studies, University of Lisbon, Portugal, November 19, 2026
 
 “[The Quest for Mappiness: Creating Communities of Spatial Practice](https://www.rachelfranklin.org/Talks/Amherst/),” Keynote, “Oh, Mappy Day,” University of Massachusetts, Amherst, April 3, 2026
 
